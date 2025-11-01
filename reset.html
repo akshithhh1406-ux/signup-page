@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OktoCamp - Reset Password</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <img src="image.png" alt="OktoCamp Logo" class="logo" />
+    <h1 class="brand">OktoCamp</h1>
+    <p class="tagline">Your Next Adventure Awaits.</p>
+
+    <div class="form-box">
+      <h2>Reset Password</h2>
+      <input type="text" id="resetContact" placeholder="Enter your phone or email" />
+      <button class="btn-gray" onclick="sendReset()">Send Reset Code</button>
+      <input type="text" id="resetOTP" placeholder="Enter the OTP sent to you" />
+      <input type="password" id="newPassword" placeholder="Create a new strong password" />
+      <input type="password" id="confirmNewPassword" placeholder="Confirm your new password" />
+      <button class="btn" onclick="confirmReset()">Confirm Change</button>
+      <p class="signup-text">Remembered your password? <a href="index.html">Back to Login</a></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
